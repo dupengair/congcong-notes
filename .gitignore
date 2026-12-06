@@ -1,0 +1,44 @@
+# Obsidian Git 忽略配置
+
+# 以下内容不建议同步到 Git 仓库（必须忽略）
+# ---------------------------------------------------
+
+# 工作区布局 - 每个用户的窗口布局、打开的文件不同，无需同步
+.obsidian/workspace/
+.obsidian/workspace.json
+
+# 插件本地数据 - 各插件的本地配置、缓存，无需同步
+.obsidian/plugins/*/data/
+
+# 缓存目录 - 存储 Obsidian 索引、预览等缓存的临时文件
+.obsidian/cache/
+
+# 最近使用文件列表 - 记录最近打开文件的历史，与本地工作流程相关
+.obsidian/last-used
+
+# 回收站目录 - 存放已删除笔记的临时存储区
+.obsidian/trash/
+
+# 本地工具会话：Claude工具的会话记录，无需同步
+.claudian/sessions/
+
+# 系统临时文件
+.DS_Store  # macOS 系统文件
+Thumbs.db  # Windows 系统文件
+
+# 临时备份文件
+*.tmp
+*.swp
+*.bak
+*.old
+
+# 历史迁移工具的旧库映射备份（来自上一个库，体积大且与本库无关）
+tools/migration_map.json.bak-*
+
+# 以下内容建议同步到 Git 仓库（不忽略）
+# ---------------------------------------------------
+# .obsidian/themes/          # 主题文件 - 同步后可在不同设备使用相同主题
+# .obsidian/theme.css        # 自定义主题CSS - 同步后可使用自定义样式
+# .obsidian/config            # 主配置文件 - 同步编辑器、外观等设置
+# .obsidian/snippets/        # 自定义代码片段 - 同步后可在不同设备使用
+# .obsidian/community-plugins.json # 社区插件列表 - 同步已安装的插件列表
